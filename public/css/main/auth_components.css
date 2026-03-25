@@ -1,0 +1,19 @@
+.line{
+    border-top: solid 5px #ffffff;
+    content: "";
+    height: 3px;
+    width: 100%;
+    /*display: table-cell;*/
+}
+
+.banner_ntc {
+    border: 3px solid;
+    border-color: #E7E7E8!important;
+    margin-top: 35px;
+    margin-bottom: 35px;
+    background-color: #B2093F;
+}
+
+.banner_ntc:hover {
+    background-color:#003B51;
+}
